@@ -1,4 +1,4 @@
-# Sales Microservice 📊
+# Sales Microservice 📊 
 
 A FastAPI-based microservice for managing sales data with comprehensive profit calculations, commission tracking, and salesperson performance analytics.
 
